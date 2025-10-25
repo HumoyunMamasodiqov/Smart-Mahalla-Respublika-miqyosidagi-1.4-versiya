@@ -1,0 +1,402 @@
+[
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-11T00:25:05.896138",
+    "time_display": "00:25",
+    "date_display": "11.10.2025"
+  },
+  {
+    "action": "Yangi viloyat qo'shildi",
+    "details": "jhcgj qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-11T00:25:13.669306",
+    "time_display": "00:25",
+    "date_display": "11.10.2025"
+  },
+  {
+    "action": "Yangi tuman/shahar qo'shildi",
+    "details": "jhcgj, jcghj (shahar) qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-11T00:25:21.300132",
+    "time_display": "00:25",
+    "date_display": "11.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-11T19:29:18.251283",
+    "time_display": "19:29",
+    "date_display": "11.10.2025"
+  },
+  {
+    "action": "Xodim tahrirlandi",
+    "details": "Andijon viloyati, Asakaa tumani, Guzar mfy - hokim5: Gopirov Zokirjondw",
+    "username": "hokim",
+    "timestamp": "2025-10-11T19:29:41.867093",
+    "time_display": "19:29",
+    "date_display": "11.10.2025"
+  },
+  {
+    "action": "Xodim o'chirildi",
+    "details": "Andijon viloyati, Asakaa tumani, Guzar mfy - hokim_yordamchisi: fdsaf",
+    "username": "hokim",
+    "timestamp": "2025-10-11T19:29:46.346398",
+    "time_display": "19:29",
+    "date_display": "11.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Andijon viloyati, Asakaa tumani, Guzar mfy - efew: efew",
+    "username": "hokim",
+    "timestamp": "2025-10-11T19:29:53.740477",
+    "time_display": "19:29",
+    "date_display": "11.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Andijon viloyati, Asakaa tumani, frewfwe MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-11T19:30:05.865156",
+    "time_display": "19:30",
+    "date_display": "11.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-13T12:35:20.986930",
+    "time_display": "12:35",
+    "date_display": "13.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-13T19:50:57.236759",
+    "time_display": "19:50",
+    "date_display": "13.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-13T20:35:44.582235",
+    "time_display": "20:35",
+    "date_display": "13.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-13T21:24:19.384311",
+    "time_display": "21:24",
+    "date_display": "13.10.2025"
+  },
+  {
+    "action": "Yangi viloyat qo'shildi",
+    "details": "humoyun qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-13T21:24:57.308814",
+    "time_display": "21:24",
+    "date_display": "13.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T07:28:32.815214",
+    "time_display": "07:28",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Andijon viloyati, Asakaa tumani, ds MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T10:27:46.200719",
+    "time_display": "10:27",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Buxoro viloyati, G‘ijduvon tumani, xsa MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T10:59:59.862524",
+    "time_display": "10:59",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Andijon viloyati, Paxtaob, y,fmhgnf MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T11:31:16.204977",
+    "time_display": "11:31",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Andijon viloyati, Asakaa tumani, saa MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T11:36:02.217038",
+    "time_display": "11:36",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Andijon viloyati, Asakaa tumani, Guzar m MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T12:07:19.943679",
+    "time_display": "12:07",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi tuman/shahar qo'shildi",
+    "details": "humoyun, hgfhfg (tuman) qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T12:07:52.778166",
+    "time_display": "12:07",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "humoyun, hgfhfg, FSDFSDFSDFSDFSDbvdfh MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T12:08:09.641832",
+    "time_display": "12:08",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T19:09:50.215677",
+    "time_display": "19:09",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "humoyun, hgfhfg, swsaa MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T19:10:09.990525",
+    "time_display": "19:10",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "humoyun, hgfhfg, K.K, MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:00:03.845407",
+    "time_display": "20:00",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "humoyun, hgfhfg, FSDFSDFSDFSDFSDbvdfh - TLR7: HJK",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:00:48.456749",
+    "time_display": "20:00",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi tuman/shahar qo'shildi",
+    "details": "humoyun, 4tt (tuman) qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:23:35.859143",
+    "time_display": "20:23",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "humoyun, 4tt, gergtertger MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:23:52.867763",
+    "time_display": "20:23",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "humoyun, 4tt, gergtertger - iib_inspektor: reter",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:23:53.219471",
+    "time_display": "20:23",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "humoyun, 4tt, gergtertger - yoshlar_yetakchisi: Sobirjonov Javohir Toxirjon o'g'il",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:23:53.331004",
+    "time_display": "20:23",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "humoyun, 4tt, gsdfgfedgdf MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:24:56.697986",
+    "time_display": "20:24",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "humoyun, 4tt, gsdfgfedgdf - iib_inspektor: gfdgdf",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:24:57.110789",
+    "time_display": "20:24",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "humoyun, 4tt, gsdfgfedgdf - mfy_raisi: gfdg",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:24:57.371952",
+    "time_display": "20:24",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "humoyun, 4tt, gsdfgfedgdf - hokim_yordamchisi: fgdefs",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:24:57.522962",
+    "time_display": "20:24",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "humoyun, 4tt, gsdfgfedgdf - yoshlar_yetakchisi: Sobirjonov Javohir Toxirjon o'g'il",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:24:57.807468",
+    "time_display": "20:24",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "humoyun, 4tt, gsdfgfedgdf - xotin_qizlar_faoli: gdfs",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:24:57.970338",
+    "time_display": "20:24",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Xodim o'chirildi",
+    "details": "humoyun, 4tt, gsdfgfedgdf - iib_inspektor: gfdgdf",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:25:58.126134",
+    "time_display": "20:25",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "MFY o'chirildi",
+    "details": "humoyun, 4tt, gergtertger MFYsi o'chirildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:26:07.524896",
+    "time_display": "20:26",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi tuman/shahar qo'shildi",
+    "details": "Namangan viloyati, norin tumani (tuman) qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:39:06.577352",
+    "time_display": "20:39",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Namangan viloyati, norin tumani, kamola MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:39:59.331328",
+    "time_display": "20:39",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Namangan viloyati, norin tumani, kamola - iib_inspektor: humoyun mamasodiqov",
+    "username": "hokim",
+    "timestamp": "2025-10-14T20:39:59.784699",
+    "time_display": "20:39",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Xodim qo'shildi",
+    "details": "Andijon viloyati, Asakaa tumani, ds - iib_inspektor: `523",
+    "username": "hokim",
+    "timestamp": "2025-10-14T23:14:03.832740",
+    "time_display": "23:14",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Yangi MFY qo'shildi",
+    "details": "Andijon viloyati, Asakaa tumani, dsds MFYsi qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-14T23:15:52.569270",
+    "time_display": "23:15",
+    "date_display": "14.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-15T13:32:31.814921",
+    "time_display": "13:32",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Viloyat o'chirildi",
+    "details": "humoyun viloyati o'chirildi",
+    "username": "hokim",
+    "timestamp": "2025-10-15T15:27:15.113560",
+    "time_display": "15:27",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Viloyat o'chirildi",
+    "details": "jhcgj viloyati o'chirildi",
+    "username": "hokim",
+    "timestamp": "2025-10-15T15:27:22.053282",
+    "time_display": "15:27",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-15T16:04:22.328000",
+    "time_display": "16:04",
+    "date_display": "15.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-16T10:17:11.772954",
+    "time_display": "10:17",
+    "date_display": "16.10.2025"
+  },
+  {
+    "action": "Yangi viloyat qo'shildi",
+    "details": "gsdhd qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-16T10:17:44.661137",
+    "time_display": "10:17",
+    "date_display": "16.10.2025"
+  },
+  {
+    "action": "Yangi tuman/shahar qo'shildi",
+    "details": "gsdhd, gfdgadfgd (shahar) qo'shildi",
+    "username": "hokim",
+    "timestamp": "2025-10-16T10:17:52.989898",
+    "time_display": "10:17",
+    "date_display": "16.10.2025"
+  },
+  {
+    "action": "Tizimga kirish",
+    "details": "hokim tizimga kirdi",
+    "username": "hokim",
+    "timestamp": "2025-10-25T09:55:34.616186",
+    "time_display": "09:55",
+    "date_display": "25.10.2025"
+  }
+]

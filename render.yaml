@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: smartmahalla-web
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn bot_with_admin:app"
+    envVars:
+      - key: PORT
+        value: 10000
+
+  - type: worker
+    name: smartmahalla-bot
+    env: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python bot_with_admin.py"
